@@ -1,55 +1,55 @@
 ## 1. datetime.date
 from datetime import date
 
-create a date object representing March 1, 2023
+create a date object representing March 1, 2023 , 
 start_date = date(2023, 3, 1)
 
 extract information such as the year, month, and day
-year = start_date.year
-month = start_date.month
-day = start_date.day
+,year = start_date.year
+, month = start_date.month
+, day = start_date.day
 
 get the day of the week (Note: Monday is coded as 0, and Sunday as 6)
-weekday = start_date.weekday()
+, weekday = start_date.weekday()
 
 the date can be formatted as a string if needed
-date_str = start_date.strftime('%Y-%m-%d')
+, date_str = start_date.strftime('%Y-%m-%d')
 
 ## 2. datetime.time
 from datetime import time
 
 create a time object with the microsecond granularity
-end_time = time(15, 45, 30, 500000)
+, end_time = time(15, 45, 30, 500000)
 
 get the hour and minute
-hour = end_time.hour
-minute = end_time.minute
-second = end_time.second
-microsecond = end_time.microsecond
+,hour = end_time.hour
+, minute = end_time.minute
+, second = end_time.second
+, microsecond = end_time.microsecond
 
 ## 3. datetime.datetime
 from datetime import time
 
 create a time object with the microsecond granularity
-end_time = time(15, 45, 30, 500000)
+, end_time = time(15, 45, 30, 500000)
 
 get the hour and minute
-hour = end_time.hour
-minute = end_time.minute
-second = end_time.second
-microsecond = end_time.microsecond
+, hour = end_time.hour
+, minute = end_time.minute
+, second = end_time.second
+, microsecond = end_time.microsecond
 
 ## 4. datetime.timedelta
 
 from datetime import timedelta
 
 create a timedelta object representing 3 hours and 15 minutes
-event_duration = timedelta(hours=3, minutes=15)
+, event_duration = timedelta(hours=3, minutes=15)
 
 get the total duration in seconds
-event_duration_seconds = event_duration.total_seconds()
+, event_duration_seconds = event_duration.total_seconds()
 
 add the duration to a start time to get an end time
-event_start_time = datetime(2023, 3, 1, 18, 15)
-event_end_time = event_start_time + event_duration
+, event_start_time = datetime(2023, 3, 1, 18, 15)
+, event_end_time = event_start_time + event_duration
 

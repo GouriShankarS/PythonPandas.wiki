@@ -66,14 +66,14 @@ add the duration to a start time to get an end time
 
 * from datetime import datetime
 
-* # Example with the standard date and time format
+* Example with the standard date and time format
 * date_str = '2023-02-28 14:30:00'
 * date_format = '%Y-%m-%d %H:%M:%S'
 
 * date_obj = datetime.strptime(date_str, date_format)
 * print(date_obj)
 
-* # Example with a different format
+* Example with a different format
 
 * date_str = '02/28/2023 02:30 PM'
 * date_format = '%m/%d/%Y %I:%M %p'

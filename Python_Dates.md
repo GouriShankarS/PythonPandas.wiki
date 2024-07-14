@@ -81,7 +81,7 @@ add the duration to a start time to get an end time
 * date_obj = datetime.strptime(date_str, date_format)
 * print(date_obj)
 
-# Converting a string with timezone information to a datetime object
+## Converting a string with timezone information to a datetime object
 
 * from datetime import datetime
 

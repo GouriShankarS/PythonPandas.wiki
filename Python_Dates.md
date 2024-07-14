@@ -53,7 +53,7 @@ add the duration to a start time to get an end time
 , event_start_time = datetime(2023, 3, 1, 18, 15)
 , event_end_time = event_start_time + event_duration
 
-## Convert a String to a datetime Object in Python Using datetime.strptime()
+## 5. Convert a String to a datetime Object in Python Using datetime.strptime()
 * %Y: 4-digit year
 * %y: 2-digit year
 * %m: 2-digit month (01-12)
@@ -62,7 +62,7 @@ add the duration to a start time to get an end time
 * %M: 2-digit minute (00-59)
 * %S: 2-digit second (00-59)
 
-## Converting a string in a specific format to a datetime object
+## 6. Converting a string in a specific format to a datetime object
 
 * from datetime import datetime
 
@@ -81,7 +81,7 @@ add the duration to a start time to get an end time
 * date_obj = datetime.strptime(date_str, date_format)
 * print(date_obj)
 
-## Converting a string with timezone information to a datetime object
+## 7. Converting a string with timezone information to a datetime object
 
 * from datetime import datetime
 

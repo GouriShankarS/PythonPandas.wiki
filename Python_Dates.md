@@ -27,19 +27,7 @@ get the hour and minute
 , second = end_time.second
 , microsecond = end_time.microsecond
 
-## 3. datetime.datetime
-from datetime import time
-
-create a time object with the microsecond granularity
-, end_time = time(15, 45, 30, 500000)
-
-get the hour and minute
-, hour = end_time.hour
-, minute = end_time.minute
-, second = end_time.second
-, microsecond = end_time.microsecond
-
-## 4. datetime.timedelta
+## 3. datetime.timedelta
 
 from datetime import timedelta
 
@@ -53,7 +41,7 @@ add the duration to a start time to get an end time
 , event_start_time = datetime(2023, 3, 1, 18, 15)
 , event_end_time = event_start_time + event_duration
 
-## 5. Convert a String to a datetime Object in Python Using datetime.strptime()
+## 4. Convert a String to a datetime Object in Python Using datetime.strptime()
 * %Y: 4-digit year
 * %y: 2-digit year
 * %m: 2-digit month (01-12)
@@ -62,7 +50,7 @@ add the duration to a start time to get an end time
 * %M: 2-digit minute (00-59)
 * %S: 2-digit second (00-59)
 
-## 6. Converting a string in a specific format to a datetime object
+## 5. Converting a string in a specific format to a datetime object
 
 * from datetime import datetime
 
@@ -81,7 +69,7 @@ add the duration to a start time to get an end time
 * date_obj = datetime.strptime(date_str, date_format)
 * print(date_obj)
 
-## 7. Converting a string with timezone information to a datetime object
+## 6. Converting a string with timezone information to a datetime object
 
 * from datetime import datetime
 
